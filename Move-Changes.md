@@ -1,3 +1,2 @@
 - Poison Fang: Back to 50 BP/50% Poison
 - Fire Lash: Special Move/Lowers Attack
-- Drain Kiss: 60 BP
