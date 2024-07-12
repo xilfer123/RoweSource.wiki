@@ -27,5 +27,11 @@ Offensive:
 - **Ghost:** Neutral
 - **Fairy:** Neutral
 
+## Ghost:
+Offensive:
+- **Grass:* Not very effective
 
+Defensive:
+- **Bug:** Neutral
+- **Fairy:** Resists
 
