@@ -13,7 +13,7 @@ Defensive:
 
 ## Fairy:
 Offensive:
-- **Grass:** Not very effective - Offense debuff, hard to hit a common type
+- **Grass:** Not very effective - Offense debuff to compensate for strong defense; Fairies live in harmony with nature
 - **Ghost:** Not very effective - Offense debuff, balances defense buff and adds to inoffensive fairy identity
 
 Defensive:
