@@ -22,7 +22,7 @@ Defensive:
 
 ## Bug:
 Offensive:
-- **Ghost:** Neutral - Needed a indirect defense debuff to counteract its offense buff anyway
+- **Ghost:** Neutral
 - **Fairy:** Neutral
 
 ## Ghost:
